@@ -319,7 +319,7 @@ jobs:
           if apt-cache madison k6 | grep -q "$K6_VERSION"; then
             sudo apt-get install -y "k6=$K6_VERSION"
           else
-            echo "[ERROR] k6 version $K6_VERSION not found"
+            echo "[ERROR] k6 version $K6_VERSION not found" >&2
             apt-cache madison k6
             exit 1
           fi
