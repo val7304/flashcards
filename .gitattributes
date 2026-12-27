@@ -9,6 +9,7 @@
 
 # Maven wrapper
 /mvnw text eol=lf
+/mvnw.cmd text eol=crlf
 
 # Files that MUST stay LF
 *.yml text eol=lf
